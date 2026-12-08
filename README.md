@@ -1,6 +1,7 @@
 # Guitarra Acústica (GTK3 + C)
 
 Pequeño simulador de guitarra acústica escrito en C con interfaz GTK3.
+
 ![img1](img1.png)
 
 ## Características
@@ -20,6 +21,7 @@ Pequeño simulador de guitarra acústica escrito en C con interfaz GTK3.
   - Asignar una tecla diferente a cada acorde
   - Agregar o eliminar acordes
 - La configuración se guarda automáticamente en `~/.config/guitarra_acustica/config.ini`
+  
  ![img1](img2.png)
 
 ## Dependencias (Ubuntu/Debian)
