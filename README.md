@@ -20,7 +20,7 @@ Pequeño simulador de guitarra acústica escrito en C con interfaz GTK3.
   - Asignar una tecla diferente a cada acorde
   - Agregar o eliminar acordes
 - La configuración se guarda automáticamente en `~/.config/guitarra_acustica/config.ini`
-- ![img1](img2.png)
+ ![img1](img2.png)
 
 ## Dependencias (Ubuntu/Debian)
 ```bash
