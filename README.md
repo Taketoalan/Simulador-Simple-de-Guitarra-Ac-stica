@@ -1,6 +1,7 @@
 # Guitarra Acústica (GTK3 + C)
 
 Pequeño simulador de guitarra acústica escrito en C con interfaz GTK3.
+[img1](img1.png)
 
 ## Características
 - 6 cuerdas (afinación estándar E2 A2 D3 G3 B3 E4)
